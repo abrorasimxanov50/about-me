@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+.container{
+    width: 1400px;
+    margin: 0 auto;
+}
+header{
+    width: 100%;
+    background-color: darkslategray;
+}
+header nav .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+header nav .container .left h1{
+    color: white;
+    font-family: sans-serif;
+}
+header nav .container .right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header nav .container .right a{
+    color: white;
+    font-family: sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+header nav .container .right a:nth-child(1){
+    color: orangered;
+}
+header nav .container .right button{
+    background-color: orangered;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: none;
+}
+.page1{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.page1 .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+    gap: 30px;
+}
+.page1 .container .left{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    /* background-color: blue; */
+}
+.page1 .container .left img{
+    width: 66%;
+    height:500px;
+    border-radius: 24px;
+    margin-left: 295px;
+}
+.page1 .container .right{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    /* background-color: aqua; */
+    padding: 30px 0;
+}
+.page1 .container .right h1{
+    font-family: sans-serif;
+    font-size: 44px;
+    align-items: center;
+}
+.page1 .container .right h3{
+    font-family: sans-serif;
+    color: orangered;
+    font-size: 19px;
+}
+.page1 .container .right p{
+    font-family: sans-serif;
+    color: grey;
+    font-size: 16px;
+}
+.page1 .container .right .card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.page1 .container .right .card span{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.page1 .container .right .card  span svg{
+    color: orangered;
+}
+.page1 .container .right .card  span h2{
+    font-family: sans-serif;
+    font-size: 20px
+}
+.page1 .container .right .card  span a{
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    color: darkslategray;
+}
+.page1 .container .right .card button{
+    background-color: darkslategray;
+    padding: 7px 0px;
+    width: 40%;
+    color: white;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+.page1 .container .right .card button svg{
+    align-items: center;
+    color: white;
+}
+.page2{
+    width: 100%;
+    padding: 40px 0;
+    background-color: orangered;
+}
+.page2 .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.page2 .container h1{
+    font-family: sans-serif;
+    color: white;
+    font-size: 25px;
+}
+.page2 .container .box{
+    /* background-color: aqua; */
+    display: flex;
+    gap: 20px;
+}
+.page2 .container .box .card{
+    width: 50%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 5px 15px rgb(88, 88, 88);
+}
+.page2 .container .box .card h1{
+    font-family: sans-serif;
+    font-size: 35px;
+    color: black;
+}  
+.page2 .container .box .card h3{
+    font-family: sans-serif;
+    font-size: 18px;
+    color: grey;
+}
+.page2 .container .box .card p{
+    font-family: sans-serif;
+    line-height: 35px;
+    font-size: 18px;
+    color: black;
+    width: 90%;
+}
+.page3{
+    width: 100%;
+    padding: 50px 0;
+}
+.page3 .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.page3 .container h1{
+    font-family: sans-serif;
+    font-size: 29px;
+}
+.page3 .container .box{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+.page3 .container .box .card{
+    width: 100%;
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid black;
+}
+.page3 .container .box .card .left{
+    width: 29%;
+    /* background-color: aqua; */
+    align-items: center;
+}
+.page3 .container .box .card .left img{
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+}
+.page3 .container .box .card .right{
+    width: 71%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.page3 .container .box .card .right h2{
+    font-family: sans-serif;
+    font-size: 40px;
+}
+.page3 .container .box .card .right .card1{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.page3 .container .box .card .right .card1 span{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 5px 18px;   
+    background-color: darkslategrey;
+    border-radius: 18px;
+    color: white;
+    letter-spacing: 1px;
+}
+.page3 .container .box .card .right .card1 h3{
+    font-family: sans-serif;
+}
+.page3 .container .box .card .right p{
+    font-family: sans-serif;
+    line-height: 27px;
+    font-size: 18px;
+    color: grey;
+}
+.page4{
+    width: 100%;
+    background: linear-gradient(45deg,orangered, darkslategrey, grey);
+    padding: 50px 0;
+}
+.page4 .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.page4 .container .box{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.page4 .container .box .top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+.page4 .container .box .top h1{
+    color: white;
+    font-family: sans-serif;
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+.page4 .container .box .top p{
+    color: rgb(195, 193, 193);
+    font-family: sans-serif;
+    font-size: 18px;
+}
+.page4 .container .box .bottom{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.page4 .container .box .bottom img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow: 1px 1px 15px 1px white;
+}
+.page4 .container .box .bottom .card1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: darkslategrey;
+    padding: 20px;
+    width: 50%;
+    border-radius: 12px;
+}
+.page4 .container .box .bottom .card1 h1{
+    font-family: sans-serif;
+    font-size: 30px;
+    color: white;
+}
+.page4 .container .box .bottom .card1 p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    color: white;
+    line-height: 27px;
+    letter-spacing: 0.5px;
+}
+.page4 .container .box .bottom .card2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    padding: 20px;
+    background-color: orangered;
+    border-radius: 12px;
+}
+.page4 .container .box .bottom .card2 h1{
+    font-family: sans-serif;
+    font-size: 30px;
+    color: white;
+}
+.page4 .container .box .bottom .card2 span{
+    display: flex;
+    color: white;
+}
+.page4 .container .box .bottom .card2 span h2{
+    font-family: sans-serif;
+    font-size: 19px;
+}
+.page4 .container .box .bottom .card2 span:nth-child(5){
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; 
+}
+.page4 .container .box .bottom .card2 span:nth-child(5) svg{
+    fill: white;
+}
